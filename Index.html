@@ -1,0 +1,20 @@
+
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Cross-site Window Name Receiver</title>
+</head>
+<body style="font-family:Arial;padding:20px">
+<h2>Cross-site Receiver</h2>
+<pre id="result">Checking window.name...</pre>
+<script>
+const marker = "CROSS_SITE_WINDOW_NAME_73921";
+
+document.getElementById("result").textContent =
+  "Origin: " + location.origin +
+  "\nwindow.name: " + JSON.stringify(window.name) +
+  "\nMarker received: " + (window.name === marker);
+</script>
+</body>
+</html>
