@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>COOP Source Test</title>
+</head>
+<body>
+  <h2>COOP Source</h2>
+  <p>Origin: <span id="origin"></span></p>
+  <p>Marker: <span id="marker"></span></p>
+
+  <a href="https://8082-cs-758755599957-default.cs-europe-west1-xedi.cloudshell.dev/">
+    Navigate to COOP destination
+  </a>
+
+  <script>
+    window.name = "CROSS_SITE_WINDOW_NAME_73921";
+
+    document.getElementById("origin").textContent =
+      location.origin;
+
+    document.getElementById("marker").textContent =
+      window.name;
+  </script>
+</body>
+</html>
